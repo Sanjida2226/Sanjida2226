@@ -2,6 +2,8 @@
 
 <div align="center">
 
+<img src="photo-round.png" width="180" alt="Sanjida Akter">
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0F766E&center=true&vCenter=true&width=600&lines=CSE+Student;Web+Developer;ML+%26+AI+Researcher;Digital+Marketer)](https://git.io/typing-svg)
 
 [![GitHub followers](https://img.shields.io/github/followers/Sanjida2226?style=social)](https://github.com/Sanjida2226)
