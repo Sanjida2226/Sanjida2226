@@ -166,6 +166,9 @@ for digital marketing, web development and branding services.
 
 **Teacher — Stamford Child Institute, Dhaka** *(2022 – Nov 2023)*
 
+**Teacher — Coaching** *(2022 – 2026 · 4 years experience)*
+4 years of teaching experience at a coaching centre.
+
 ---
 
 ## 🎓 Education
