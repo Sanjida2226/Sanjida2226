@@ -158,11 +158,10 @@ Admin Dashboard. Firebase Auth + Firestore on the free plan, live on Netlify.
 
 ## 💼 Experience
 
-**Executive, Influencer Campaign Management — Exito Agency, Dhaka** *(Nov 2026 – Present)*
-Manage influencer campaigns for brands, including the SESA Pro Shine Hair
-Serum campaign — coordinating macro and mass influencers in lifestyle,
-beauty and hair-care. Build prospect lists of small Bangladeshi businesses
-for digital marketing, web development and branding services.
+**Influencer Marketing & Campaign Management** *(Nov 2026 – Present)*
+Experience managing influencer campaigns for brands, including the SESA Pro
+Shine Hair Serum campaign — coordinating macro and mass influencers in
+lifestyle, beauty and hair-care categories.
 
 **Teacher — Stamford Child Institute, Dhaka** *(2022 – Nov 2023)*
 
