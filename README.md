@@ -183,7 +183,7 @@ lifestyle, beauty and hair-care categories.
 
 - **Level-3, NSDA Competent**
 - **1st Place** — Inter College Science Fair Competition (29 October 2021)
-- **1st Speaker** — Debate Competition
+- **1st Speaker — 1st Position** — Debate Competition
 
 ---
 
