@@ -18,7 +18,7 @@
 
 Hi, I'm **Sanjida Akter**, a motivated and detail-oriented **Computer Science
 and Engineering student at Southeast University, Dhaka**, with a strong
-academic background and a **CGPA of 3.70 / 4.00** (9th semester).
+academic background and a **CGPA of 3.70 / 4.00** (11th semester).
 
 I build real things — web apps, mobile apps and eCommerce websites — and I
 research machine learning for Bangla language and healthcare. Alongside
@@ -171,7 +171,7 @@ for digital marketing, web development and branding services.
 ## 🎓 Education
 
 **B.Sc. in Computer Science and Engineering** — Southeast University, Dhaka
-*(2023 – Present, 9th semester · CGPA 3.70/4.00)*
+*(2023 – Present, 11th semester · CGPA 3.70/4.00)*
 
 **HSC, Science** — Hazi Misir Ali College, Dhaka *(2020 – 2022 · GPA 4.83/5.00)*
 
