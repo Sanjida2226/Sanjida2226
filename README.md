@@ -134,6 +134,8 @@ Admin Dashboard. Firebase Auth + Firestore on the free plan, live on Netlify.
 | Project | What it is | Tech |
 | --- | --- | --- |
 | [**ShopNest**](https://github.com/Sanjida2226/shopnest) | Daraz-like eCommerce website, 450 products, Firebase backend, live on Netlify | HTML, CSS, JavaScript, Firebase |
+| [**NexaMart**](https://github.com/Sanjida2226/nexamart) | Modern online store, 450 products, wishlist, quick view, variants, Firebase backend | HTML, CSS, JavaScript, Firebase |
+| [**NexaMart WhatsApp Bot**](https://github.com/Sanjida2226/nexamart-whatsapp-bot) | AI auto-reply bot for Business WhatsApp — Bangla replies, Sheet prices, orders, bKash TrxID | n8n, Gemini, Google Sheets, Riwhap |
 | [**MySpace**](https://github.com/Sanjida2226/myspace) | Personal notes & file-storage web app — private self-chat, Google Drive backup, collections, offline search, themes, reminders | Next.js, React, TypeScript, NextAuth, Google Drive API |
 | [**AgroBD**](https://github.com/Sanjida2226/agrobd) | Agriculture support mobile app giving farmers information and support | Android Studio, Java, Firebase / MySQL |
 
