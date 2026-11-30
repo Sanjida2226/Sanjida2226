@@ -181,6 +181,7 @@ for digital marketing, web development and branding services.
 
 - **Level-3, NSDA Competent**
 - **1st Place** — Inter College Science Fair Competition (29 October 2021)
+- **1st Speaker** — Debate Competition
 
 ---
 
