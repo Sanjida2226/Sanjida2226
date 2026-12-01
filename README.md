@@ -23,14 +23,14 @@ academic background and a **CGPA of 3.70 / 4.00** (11th semester).
 I build real things — web apps, mobile apps and eCommerce websites — and I
 research machine learning for Bangla language and healthcare. Alongside
 coding, I work in graphic design, video editing and digital marketing, and I
-currently manage influencer campaigns for brands at Exito Agency.
+currently manage influencer marketing campaigns for brands.
 
 I'm a quick learner with strong communication skills in **Bangla, English
 and Hindi**, and I'm looking for opportunities to apply my technical and
 creative skills in a dynamic work environment.
 
 - 🎓 B.Sc. CSE, Southeast University — CGPA 3.70/4.00
-- 💼 Influencer Campaign Executive, Exito Agency
+- 💼 Influencer Marketing & Campaign Management
 - 🔬 Researching Bangla NLP, depression detection & medical AI
 - 📍 Narayanganj, Bangladesh
 - 📫 isratj121006@gmail.com
