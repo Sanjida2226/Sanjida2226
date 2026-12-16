@@ -2,7 +2,7 @@
 
 <img src="photo-round.png" width="180" alt="Sanjida Akter"/>
 
-# Hi, I'm Sanjida Akter ✨
+# Hi, I'm Sanjida Akter
 
 **Southeast University, Dhaka** · 🏅 **NSDA Level 3 Competent** — Graphic Design & Digital Marketing
 
