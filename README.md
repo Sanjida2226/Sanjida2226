@@ -46,42 +46,21 @@ I'm a quick learner with strong communication skills in **Bangla, English and Hi
 
 <div align="center">
 
-#### 💻 Programming
-
-<img src="https://skillicons.dev/icons?i=c,java,py,html,css,js,ts&theme=light" alt="C, Java, Python, HTML5, CSS3, JavaScript and TypeScript icons" />
-<br />
-<sub><b>C &nbsp;·&nbsp; Java &nbsp;·&nbsp; Python &nbsp;·&nbsp; HTML5 &nbsp;·&nbsp; CSS3 &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; TypeScript</b></sub>
-
-#### 🌐 Web & Mobile
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,androidstudio,firebase,mysql,mongodb&theme=light" alt="React, Next.js, Android Studio, Firebase, MySQL and MongoDB icons" />
-<br />
-<sub><b>React &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; Android Studio &nbsp;·&nbsp; Firebase &nbsp;·&nbsp; MySQL &nbsp;·&nbsp; MongoDB</b></sub>
-<br />
-<sub>SQL &nbsp;·&nbsp; Cloud Firestore</sub>
+<img src="skills-3d.svg" width="100%" alt="Animated 3D skills — C, Java, Python, HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Firebase, MySQL, MongoDB, Figma, Git, GitHub and VS Code" />
 
 #### 🤖 ML & AI
 
-<img src="https://skillicons.dev/icons?i=py&theme=light" alt="Python icon" />
-<br />
 <sub><b>Deep Learning &nbsp;·&nbsp; Transfer Learning &nbsp;·&nbsp; CNNs &nbsp;·&nbsp; XLM-RoBERTa &nbsp;·&nbsp; BanglaBERT</b></sub>
 
 #### 🎨 Design & Marketing
 
-<img src="https://skillicons.dev/icons?i=figma&theme=light" alt="Figma icon" />
-<br />
-<sub><b>Graphic Design &nbsp;·&nbsp; Video Editing &nbsp;·&nbsp; Figma &nbsp;·&nbsp; UI/UX</b></sub>
+<sub><b>Graphic Design &nbsp;·&nbsp; Video Editing &nbsp;·&nbsp; UI/UX</b></sub>
 <br />
 <sub>On-Page SEO &nbsp;·&nbsp; Social Media Marketing &nbsp;·&nbsp; Influencer Campaigns &nbsp;·&nbsp; Content Promotion</sub>
 
-#### 🧰 Tools
+#### 🗣️ Languages
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,gcp,latex&theme=light" alt="Git, GitHub, VS Code, Google Cloud and LaTeX icons" />
-<br />
-<sub><b>Git &nbsp;·&nbsp; GitHub &nbsp;·&nbsp; VS Code &nbsp;·&nbsp; Google Cloud &nbsp;·&nbsp; LaTeX</b></sub>
-
-<br />
-<sub>🗣️ <b>Bangla</b> (Native) &nbsp;·&nbsp; <b>English</b> (Intermediate–Upper-Intermediate) &nbsp;·&nbsp; <b>Hindi</b> (Fluent)</sub>
+<sub><b>Bangla</b> (Native) &nbsp;·&nbsp; <b>English</b> (Intermediate–Upper-Intermediate) &nbsp;·&nbsp; <b>Hindi</b> (Fluent)</sub>
 
 </div>
 
