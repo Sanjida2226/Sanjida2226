@@ -42,25 +42,25 @@ I'm a quick learner with strong communication skills in **Bangla, English and Hi
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00C9A7,35:2563EB,70:7C3AED,100:FF2E93&height=8" alt=""/>
 
-## 🛠️ Skills & Tools
+
 
 <div align="center">
 
-<img src="skills-3d.svg" width="100%" alt="Animated 3D skills — C, Java, Python, HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Firebase, MySQL, MongoDB, Figma, Git, GitHub and VS Code" />
+<img src="skills-3d.svg" width="100%" alt="Animated 3D skills — C, Java, Python, HTML5, CSS, JavaScript, TypeScript, React, Next.js, Firebase, MySQL, MongoDB, Figma, Git, GitHub and VS Code" />
 
-#### 🤖 ML & AI
+<p><b>🤖 ML & AI</b><br>Deep Learning · Transfer Learning · CNNs · XLM-RoBERTa · BanglaBERT</p>
 
-<sub><b>Deep Learning &nbsp;·&nbsp; Transfer Learning &nbsp;·&nbsp; CNNs &nbsp;·&nbsp; XLM-RoBERTa &nbsp;·&nbsp; BanglaBERT</b></sub>
 
-#### 🎨 Design & Marketing
 
-<sub><b>Graphic Design &nbsp;·&nbsp; Video Editing &nbsp;·&nbsp; UI/UX</b></sub>
-<br />
-<sub>On-Page SEO &nbsp;·&nbsp; Social Media Marketing &nbsp;·&nbsp; Influencer Campaigns &nbsp;·&nbsp; Content Promotion</sub>
+<p><b>🎨 Design & Marketing</b><br>Graphic Design · Video Editing · UI/UX · On-Page SEO · Social Media Marketing · Influencer Campaigns · Content Promotion</p>
 
-#### 🗣️ Languages
 
-<sub><b>Bangla</b> (Native) &nbsp;·&nbsp; <b>English</b> (Intermediate–Upper-Intermediate) &nbsp;·&nbsp; <b>Hindi</b> (Fluent)</sub>
+
+
+
+<p><b>🗣️ Languages</b><br><b>Bangla</b> (Native) · <b>English</b> (Intermediate–Upper-Intermediate) · <b>Hindi</b> (Fluent)</p>
+
+
 
 </div>
 
