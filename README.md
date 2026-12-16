@@ -119,13 +119,13 @@ creative skills in a dynamic work environment.
 
 ## 🚀 Featured Project
 
-### [ShopNest](https://github.com/Sanjida2226/shopnest) — Daraz-like eCommerce Website
+### [RS Collection Shop](https://github.com/Sanjida2226/shopnest) — Daraz-like eCommerce Website
 A full online shop for Bangladesh: **450 products in 15 categories**,
 Flash Sale, cart, checkout with cash on delivery, order tracking and an
 Admin Dashboard. Firebase Auth + Firestore on the free plan, live on Netlify.
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Netlify-00C7B7?style=for-the-badge)](https://steady-biscuit-ad3f7e.netlify.app)
-[![Repo](https://img.shields.io/badge/Repo-ShopNest-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sanjida2226/shopnest)
+[![Repo](https://img.shields.io/badge/Repo-RS_Collection_Shop-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sanjida2226/shopnest)
 
 ---
 
@@ -133,11 +133,11 @@ Admin Dashboard. Firebase Auth + Firestore on the free plan, live on Netlify.
 
 | Project | What it is | Tech |
 | --- | --- | --- |
-| [**ShopNest**](https://github.com/Sanjida2226/shopnest) | Daraz-like eCommerce website, 450 products, Firebase backend, live on Netlify | HTML, CSS, JavaScript, Firebase |
-| [**NexaMart**](https://github.com/Sanjida2226/nexamart) | Modern online store, 450 products, wishlist, quick view, variants, Firebase backend | HTML, CSS, JavaScript, Firebase |
-| [**NexaMart WhatsApp Bot**](https://github.com/Sanjida2226/nexamart-whatsapp-bot) | AI auto-reply bot for Business WhatsApp — Bangla replies, Sheet prices, orders, bKash TrxID | n8n, Gemini, Google Sheets, Riwhap |
-| [**MySpace**](https://github.com/Sanjida2226/myspace) | Personal notes & file-storage web app — private self-chat, Google Drive backup, collections, offline search, themes, reminders | Next.js, React, TypeScript, NextAuth, Google Drive API |
-| [**AgroBD**](https://github.com/Sanjida2226/agrobd) | Agriculture support mobile app giving farmers information and support | Android Studio, Java, Firebase / MySQL |
+| [**RS Collection Shop**](https://github.com/Sanjida2226/shopnest) | Daraz-like eCommerce website, 450 products, Firebase backend, live on Netlify | HTML, CSS, JavaScript, Firebase |
+| [**RS Smart Mart**](https://github.com/Sanjida2226/nexamart) | Modern online store, 450 products, wishlist, quick view, variants, Firebase backend | HTML, CSS, JavaScript, Firebase |
+| [**RS Collection Order Chat**](https://github.com/Sanjida2226/nexamart-whatsapp-bot) | AI auto-reply bot for Business WhatsApp — Bangla replies, Sheet prices, orders, bKash TrxID | n8n, Gemini, Google Sheets, Riwhap |
+| [**Daily Notes**](https://github.com/Sanjida2226/myspace) | Personal notes & file-storage web app — private self-chat, Google Drive backup, collections, offline search, themes, reminders | Next.js, React, TypeScript, NextAuth, Google Drive API |
+| [**Greenora Agro**](https://github.com/Sanjida2226/agrobd) | Agriculture support mobile app giving farmers information and support | Android Studio, Java, Firebase / MySQL |
 
 *Also: Post-COVID-19 Vaccination Symptom Dataset (EDA) · Ping Pong Game (Python) · Student Management System (Java)*
 
@@ -199,6 +199,6 @@ lifestyle, beauty and hair-care categories.
 
 <div align="center">
 
-*Thanks for visiting my profile! ⭐ If you like my work, give a star to [ShopNest](https://github.com/Sanjida2226/shopnest).*
+*Thanks for visiting my profile! ⭐ If you like my work, give a star to [RS Collection Shop](https://github.com/Sanjida2226/shopnest).*
 
 </div>
