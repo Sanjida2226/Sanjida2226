@@ -44,57 +44,46 @@ I'm a quick learner with strong communication skills in **Bangla, English and Hi
 
 ## 🛠️ Skills & Tools
 
-### 💻 Programming Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+<div align="center">
 
-### 🌐 Web & Mobile Development
-![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-7C3AED?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+#### 💻 Programming
 
-### 🤖 Machine Learning & AI
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Transfer Learning](https://img.shields.io/badge/Transfer_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![CNNs](https://img.shields.io/badge/CNNs-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![XLM-RoBERTa](https://img.shields.io/badge/XLM--RoBERTa-FFD21F?style=for-the-badge&logo=huggingface&logoColor=black)
-![BanglaBERT](https://img.shields.io/badge/BanglaBERT-FFD21F?style=for-the-badge&logo=huggingface&logoColor=black)
+<img src="https://skillicons.dev/icons?i=c,java,py,html,css,js,ts&theme=light" alt="C, Java, Python, HTML5, CSS3, JavaScript and TypeScript icons" />
+<br />
+<sub><b>C &nbsp;·&nbsp; Java &nbsp;·&nbsp; Python &nbsp;·&nbsp; HTML5 &nbsp;·&nbsp; CSS3 &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; TypeScript</b></sub>
 
-### 🎨 Design & Creativity
-![Graphic Design](https://img.shields.io/badge/Graphic_Design-FF61F6?style=for-the-badge&logo=canva&logoColor=black)
-![Video Editing](https://img.shields.io/badge/Video_Editing-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![UI/UX](https://img.shields.io/badge/UI%2FUX-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+#### 🌐 Web & Mobile
 
-### 📈 Digital Marketing & SEO
-![On-Page SEO](https://img.shields.io/badge/On--Page_SEO-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Social Media Marketing](https://img.shields.io/badge/Social_Media_Marketing-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
-![Influencer Campaigns](https://img.shields.io/badge/Influencer_Campaigns-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
-![Content Promotion](https://img.shields.io/badge/Content_Promotion-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
+<img src="https://skillicons.dev/icons?i=react,nextjs,androidstudio,firebase,mysql,mongodb&theme=light" alt="React, Next.js, Android Studio, Firebase, MySQL and MongoDB icons" />
+<br />
+<sub><b>React &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; Android Studio &nbsp;·&nbsp; Firebase &nbsp;·&nbsp; MySQL &nbsp;·&nbsp; MongoDB</b></sub>
+<br />
+<sub>SQL &nbsp;·&nbsp; Cloud Firestore</sub>
 
-### 🗄️ Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Cloud Firestore](https://img.shields.io/badge/Cloud_Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+#### 🤖 ML & AI
 
-### 🧰 Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-FF2E93?style=for-the-badge&logo=github&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+<img src="https://skillicons.dev/icons?i=py&theme=light" alt="Python icon" />
+<br />
+<sub><b>Deep Learning &nbsp;·&nbsp; Transfer Learning &nbsp;·&nbsp; CNNs &nbsp;·&nbsp; XLM-RoBERTa &nbsp;·&nbsp; BanglaBERT</b></sub>
 
-### 🗣️ Languages
-![Bangla](https://img.shields.io/badge/Bangla-Native-006A4E?style=for-the-badge)
-![English](https://img.shields.io/badge/English-Intermediate--Upper--Intermediate-0072C6?style=for-the-badge)
-![Hindi](https://img.shields.io/badge/Hindi-Fluent-FF9933?style=for-the-badge)
+#### 🎨 Design & Marketing
+
+<img src="https://skillicons.dev/icons?i=figma&theme=light" alt="Figma icon" />
+<br />
+<sub><b>Graphic Design &nbsp;·&nbsp; Video Editing &nbsp;·&nbsp; Figma &nbsp;·&nbsp; UI/UX</b></sub>
+<br />
+<sub>On-Page SEO &nbsp;·&nbsp; Social Media Marketing &nbsp;·&nbsp; Influencer Campaigns &nbsp;·&nbsp; Content Promotion</sub>
+
+#### 🧰 Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,gcp,latex&theme=light" alt="Git, GitHub, VS Code, Google Cloud and LaTeX icons" />
+<br />
+<sub><b>Git &nbsp;·&nbsp; GitHub &nbsp;·&nbsp; VS Code &nbsp;·&nbsp; Google Cloud &nbsp;·&nbsp; LaTeX</b></sub>
+
+<br />
+<sub>🗣️ <b>Bangla</b> (Native) &nbsp;·&nbsp; <b>English</b> (Intermediate–Upper-Intermediate) &nbsp;·&nbsp; <b>Hindi</b> (Fluent)</sub>
+
+</div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FF2E93,35:7C3AED,70:2563EB,100:00C9A7&height=8" alt=""/>
 
