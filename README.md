@@ -1,12 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E93,35:7C3AED,70:2563EB,100:00C9A7&height=240&section=header&text=Sanjida%20Akter&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=CSE%20Student%20%7C%20Graphic%20Designer%20%7C%20Digital%20Marketer&descAlignY=56&descSize=20" alt="Sanjida Akter — CSE Student | Graphic Designer | Digital Marketer"/>
-
 <div align="center">
 
 <img src="photo-round.png" width="180" alt="Sanjida Akter"/>
 
 # 🌸 Hi, I'm Sanjida Akter ✨
-
-### 💻 CSE Student · 🎨 Graphic Designer · 📈 Digital Marketer
 
 **Southeast University, Dhaka** · 🏅 **NSDA Level 3 Competent** — Graphic Design & Digital Marketing
 
@@ -95,6 +91,10 @@ I'm **Sanjida Akter**, a **Computer Science and Engineering student at Southeast
 
 ## 🔬 Research
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Sanjida2226/Sanjida2226/fd271c2/research-3d.svg" width="100%" alt="Animated 3D Research - Bangla NLP, Machine Learning, Transfer Learning and Medical AI"/>
+</div>
+
 - **Beyond Sentiment: Detecting Emotional Distress and Support-Seeking Behavior in Bangla Social Media Using Multi-Task Learning** — Python, XLM-RoBERTa, BanglaBERT. Final Year Design Project (CSE 460).
 - **EchoMind-BD** — a dataset of online behaviour and depression patterns among Bangladeshi users *(ongoing)*.
 - **A Conceptual and Simulation-Based ML Framework for Detecting Sustainability-Related Operational Anomalies in Bangladeshi Textile SMEs** *(ongoing)*.
@@ -102,12 +102,16 @@ I'm **Sanjida Akter**, a **Computer Science and Engineering student at Southeast
 
 ## 💼 Experience
 
-**Influencer Marketing & Campaign Management** *(Nov 2026 – Present)*
-Experience managing influencer campaigns for brands, including the SESA Pro Shine Hair Serum campaign — coordinating macro and mass influencers in lifestyle, beauty and hair-care categories.
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Sanjida2226/Sanjida2226/fd271c2/experience-3d.svg" width="100%" alt="Animated 3D Experience - Influencer Marketing, Graphic Design, Digital Marketing and Teaching"/>
+</div>
+
+**Influencer Marketing & Campaign Management** *(Nov 2026 – Present)*<br>
+Managing influencer campaigns for brands, including the SESA Pro Shine Hair Serum campaign — coordinating macro and mass influencers in lifestyle, beauty and hair-care categories.
 
 **Teacher — Stamford Child Institute, Dhaka** *(2022 – Nov 2023)*
 
-**Teacher — Coaching** *(2022 – 2026 · 4 years experience)*
+**Teacher — Coaching** *(2022 – 2026 · 4 years experience)*<br>
 4 years of teaching experience at a coaching centre.
 
 ## 🎓 Education
