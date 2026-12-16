@@ -26,19 +26,11 @@
 
 ## 👩‍💻 About Me
 
-Hi, I'm **Sanjida Akter**, a motivated and detail-oriented **Computer Science and Engineering student at Southeast University, Dhaka**, with a strong academic background and a **CGPA of 3.70 / 4.00** (11th semester).
+<div align="center">
+        <img src="https://raw.githubusercontent.com/Sanjida2226/Sanjida2226/e5db598/about-3d.svg" width="100%" alt="Animated 3D About Me - Sanjida Akter"/>
+</div>
 
-I build real things — web apps, mobile apps and eCommerce websites — and I research machine learning for Bangla language and healthcare. Alongside coding, I work as a **graphic designer** and **digital marketer**, and I currently manage influencer marketing campaigns for brands.
-
-I'm a quick learner with strong communication skills in **Bangla, English and Hindi**, and I love combining technical and creative skills to build products that look as good as they work. 🌿
-
-- 🎓 B.Sc. CSE, Southeast University — CGPA 3.70/4.00
-- 🏅 **NSDA Level 3 Competent** — Graphic Design & Digital Marketing
-- 💼 Influencer Marketing & Campaign Management
-- 🔬 Researching Bangla NLP, depression detection & medical AI
-- 🌐 Portfolio: **https://sanjida2226.github.io/cse-portfolio/**
-- 📍 Narayanganj, Bangladesh
-- 📫 isratj121006@gmail.com
+I'm **Sanjida Akter**, a **Computer Science and Engineering student at Southeast University, Dhaka** (11th semester, CGPA 3.70/4.00) and an **NSDA Level 3 Competent Graphic Designer and Digital Marketer** based in Narayanganj, Bangladesh. I build web and mobile applications, create design and marketing content, and research machine learning for Bangla NLP and medical AI. Explore my [portfolio](https://sanjida2226.github.io/cse-portfolio/) or connect with me on [LinkedIn](https://www.linkedin.com/in/sanjida-akter-89026840a/).
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00C9A7,35:2563EB,70:7C3AED,100:FF2E93&height=8" alt=""/>
 
