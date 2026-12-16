@@ -46,7 +46,7 @@ I'm a quick learner with strong communication skills in **Bangla, English and Hi
 
 <div align="center">
 
-<img src="skills-3d.svg" width="100%" alt="Animated 3D skills — C, Java, Python, HTML5, CSS, JavaScript, TypeScript, React, Next.js, Firebase, MySQL, MongoDB, Figma, Git, GitHub and VS Code" />
+<img src="skills-3d.svg?v=2" width="100%" alt="Animated 3D skills — C, Java, Python, HTML5, CSS, JavaScript, TypeScript, React, Next.js, Firebase, MySQL, MongoDB, Figma, Git, GitHub and VS Code" />
 
 <p><b>🤖 ML & AI</b><br>Deep Learning · Transfer Learning · CNNs · XLM-RoBERTa · BanglaBERT</p>
 
